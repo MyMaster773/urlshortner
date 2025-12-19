@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftLink | Fast URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <a href="#" class="logo">SwiftLink </a>
+            <nav></nav>
+        </header>
+
+        <main>
+            <h1>Make your links<br>short and sweet.</h1>
+            <p class="subtitle">Paste your long URL below to create a shortened link instantly.</p>
+
+            <form class="shortener-card" id="shorten-form">
+                <input type="text" id="long-url" placeholder="Paste link here (e.g., https://example.com/very/long/url)" required>
+                <button type="submit" class="btn-shorten">Shorten URL</button>
+            </form>
+
+            <div id="result-area">
+                <span id="short-url-text" class="short-link"></span>
+                <button class="btn-copy" onclick="copyToClipboard()">Copy</button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        &copy; 2025 SwiftLink. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
